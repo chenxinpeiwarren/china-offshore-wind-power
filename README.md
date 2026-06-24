@@ -62,7 +62,7 @@ This is a domain-expertise module for [Claude Code](https://docs.anthropic.com/e
 
 Ten years on the front line of China's offshore wind operations. I help investors, analysts, and project developers understand what the data actually means — not what the marketing deck says.
 
-Contact: [GitHub Issues](https://github.com/waterwawawa/china-offshore-wind-power/issues)
+Contact: **waterwawawa@outlook.com**
 
 ---
 
@@ -90,7 +90,7 @@ Contact: [GitHub Issues](https://github.com/waterwawawa/china-offshore-wind-powe
 
 10 年集控中心一线实战经验。帮投资者、分析师、项目开发商看懂数据背后的真实含义。
 
-联系：[GitHub Issues](https://github.com/waterwawawa/china-offshore-wind-power/issues)
+联系：**waterwawawa@outlook.com**
 
 ---
 
